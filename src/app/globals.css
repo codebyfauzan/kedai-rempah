@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-deepbrown: #2B1F14;
+  --color-mochbrown: #4A3220;
+  --color-amber: #C4853A;
+  --color-cream: #E8C98A;
+  --color-parchment: #F2E8D5;
+}
+
+@theme inline {
+  --font-serif: var(--font-playfair);
+  --font-sans: var(--font-dm-sans);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #F2E8D5;
+  color: #2B1F14;
+}
