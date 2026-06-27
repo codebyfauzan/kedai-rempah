@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Playfair_Display, DM_Sans } from "next/font/google";
+import { siteUrl } from "@/lib/site";
 import "./globals.css";
 
 const playfair = Playfair_Display({
@@ -14,7 +15,6 @@ const dmSans = DM_Sans({
   display: "swap",
 });
 
-const siteUrl = "https://kedairempah78.com";
 const siteName = "Kedai Rempah '78";
 const siteDescription =
   "Kopi lama, cerita baru. Warung kopi bergaya era 70-an di Pontianak, Kalimantan Barat.";
